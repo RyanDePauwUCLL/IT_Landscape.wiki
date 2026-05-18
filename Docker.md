@@ -20,8 +20,5 @@ Een container is een apart proces op je computer dat volledig is afgeschermd van
 4. Dan voer je deze commando uit om Docker Desktop te starten: "**docker run -dp 80:80 docker/getting-started**"
 5. Dan open je browser en plak deze link in je zoekbalk: "**http://localhost/**"
 
-<img width="605" height="358" alt="image" src="https://github.com/user-attachments/assets/0f54dc2d-5192-45ee-82bd-42f3af520fb6" />
-
-
 
 
