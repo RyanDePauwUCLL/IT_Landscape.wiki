@@ -8,17 +8,17 @@ Een container is een apart proces op je computer dat volledig is afgeschermd van
 
 # Installatie-Instructies
 
-Je installeert eerst Docker Desktop via deze link:
+1. Je installeert eerst Docker Desktop via deze link:
 
 https://www.docker.com/products/docker-desktop/
 
-* Na installatie open je Docker Desktop
-* Dan voer je deze commando uit: "**wsl --update**" in je Terminal
+2. Na installatie open je Docker Desktop
+3. Dan voer je deze commando uit: "**wsl --update**" in je Terminal
 
 <img width="689" height="350" alt="image" src="https://github.com/user-attachments/assets/3b5a5051-1fd4-43c1-8a62-cad9fa59502a" />
 
-* Dan voer je deze commando uit om Docker Desktop te starten: "**docker run -dp 80:80 docker/getting-started**"
-* Dan open je browser en plak deze link in je zoekbalk: "**http://localhost/**"
+4. Dan voer je deze commando uit om Docker Desktop te starten: "**docker run -dp 80:80 docker/getting-started**"
+5. Dan open je browser en plak deze link in je zoekbalk: "**http://localhost/**"
 
 <img width="605" height="358" alt="image" src="https://github.com/user-attachments/assets/0f54dc2d-5192-45ee-82bd-42f3af520fb6" />
 
