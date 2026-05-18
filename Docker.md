@@ -17,17 +17,17 @@ Een container is een apart proces op je computer dat volledig is afgeschermd van
 4. Dan voer je deze commando uit om een Docker Desktop tutorial te starten: "**docker run -dp 80:80 docker/getting-started**"
 
 <div align="center">
-  <img width="689" height="350" alt="image" src="https://github.com/user-attachments/assets/3b5a5051-1fd4-43c1-8a62-cad9fa59502a" />
+  <img width="650" height="350" alt="image" src="https://github.com/user-attachments/assets/3b5a5051-1fd4-43c1-8a62-cad9fa59502a" />
 </div>
 
 
 5. Ten slotte in je Docker Desktop klik je op deze link (Port(s) 80:80):
 <div align="center">
-  <img width="981" height="304" alt="image" src="https://github.com/user-attachments/assets/dde9572b-bad6-4808-9651-25b86d191efa" />
+  <img width="650" height="350" alt="image" src="https://github.com/user-attachments/assets/dde9572b-bad6-4808-9651-25b86d191efa" />
 </div>
 
 
 6. Dan krijg je deze pagina open
 <div align="center">
-  <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/c1a85a8e-6e2b-46ca-848a-2d5c1d5255a7" />
+  <img width="650" height="350" alt="image" src="https://github.com/user-attachments/assets/c1a85a8e-6e2b-46ca-848a-2d5c1d5255a7" />
 </div>
