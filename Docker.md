@@ -14,6 +14,9 @@ https://www.docker.com/products/docker-desktop/
 
 * Na installatie open je Docker Desktop
 * Dan voer je deze commando uit: "**wsl --update**" in je Terminal
+
+<img width="689" height="350" alt="image" src="https://github.com/user-attachments/assets/3b5a5051-1fd4-43c1-8a62-cad9fa59502a" />
+
 * Dan voer je deze commando uit om Docker Desktop te starten: "**docker run -dp 80:80 docker/getting-started**"
 * Dan open je browser en plak deze link in je zoekbalk: "**http://localhost/**"
 
