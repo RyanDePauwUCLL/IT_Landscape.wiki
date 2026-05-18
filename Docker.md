@@ -24,6 +24,10 @@ Wanneer een container wordt uitgevoerd, maakt deze gebruik van een geïsoleerd b
 
    `docker run -dp 80:80 docker/getting-started`
 
+*    `-d` - de container in de achtergrondmodus uitvoeren (op de achtergrond)
+*    `-p 80:80` - koppel poort 80 van de host aan poort 80 in de container
+*    `docker/getting-started` - de afbeelding die moet worden gebruikt
+
 <div align="center">
   <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/3b5a5051-1fd4-43c1-8a62-cad9fa59502a" />
 </div>
