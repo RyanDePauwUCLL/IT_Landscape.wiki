@@ -14,8 +14,10 @@ Een container is een apart proces op je computer dat volledig is afgeschermd van
 
 2. Na installatie open je Docker Desktop
 3. Voer het volgende commando uit in je Terminal:
+
    `wsl --update`
 4. Dan voer je deze commando uit om een Docker Desktop tutorial te starten:
+
    `docker run -dp 80:80 docker/getting-started`
 
 <div align="center">
