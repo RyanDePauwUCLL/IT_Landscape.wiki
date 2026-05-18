@@ -1,24 +1,24 @@
 # Wat is Docker ?
 
-Docker is een Open Source platform waarmee software-ontwikkelaars en IT-beheerders applicaties eenvoudig kunnen ontwikkelen, verpakken en distribueren in containers.
+**Docker ** is een **Open Source platform** waarmee software-ontwikkelaars en IT-beheerders applicaties eenvoudig kunnen ontwikkelen, verpakken en distribueren in containers.
 
 # Wat is een Docker container?
 
-Een container is een apart proces op je computer dat volledig is afgeschermd van alle andere processen op de hostcomputer. Deze afscherming maakt gebruik van kernel-namespaces en cgroups, functies die al geruime tijd in Linux aanwezig zijn. Docker heeft ervoor gezorgd dat deze mogelijkheden toegankelijk en gebruiksvriendelijk zijn geworden.
+Een **container** is een apart proces op je computer dat volledig is afgeschermd van alle andere processen op de hostcomputer. Deze afscherming maakt gebruik van **kernel-namespaces** en cgroups, functies die al geruime tijd in **Linux ** aanwezig zijn. Docker heeft ervoor gezorgd dat deze mogelijkheden toegankelijk en gebruiksvriendelijk zijn geworden.
 
 # Wat is een Docker Image
 
-Wanneer een container wordt uitgevoerd, maakt deze gebruik van een geïsoleerd bestandssysteem. Dit aangepaste bestandssysteem wordt geleverd door een containerimage. Aangezien de image het bestandssysteem van de container bevat, moet deze alles bevatten wat nodig is om de applicatie uit te voeren: alle afhankelijkheden, configuraties, scripts, binaire bestanden, enzovoort. De image bevat ook andere configuratie-informatie voor de container, zoals omgevingsvariabelen, een standaardcommando dat moet worden uitgevoerd en andere metagegevens.
+Wanneer een **container ** wordt uitgevoerd, maakt deze gebruik van een geïsoleerd bestandssysteem. Dit aangepaste bestandssysteem wordt geleverd door een containerimage. Aangezien de image het bestandssysteem van de container bevat, moet deze alles bevatten wat nodig is om de applicatie uit te voeren: alle afhankelijkheden, configuraties, scripts, binaire bestanden, enzovoort. De image bevat ook andere configuratie-informatie voor de container, zoals omgevingsvariabelen, een standaardcommando dat moet worden uitgevoerd en andere metagegevens.
 
 # Historische context
 
-Docker werd ontwikkeld door Solomon Hykes als intern project bij dotCloud, een Frans bedrijf gespecialiseerd in Platform-as-a-Service. Samen met collega's Andrea Luzzardi en Francois-Xavier Bourlet bouwde hij Docker voort op de bestaande open source technologieën van dotCloud.
+**Docker** werd ontwikkeld door **Solomon Hykes** als intern project bij **dotCloud**, een Frans bedrijf gespecialiseerd in Platform-as-a-Service. Samen met collega's **Andrea Luzzardi** en **Francois-Xavier Bourlet ** bouwde hij Docker voort op de bestaande open source technologieën van **dotCloud**.
 
-In maart 2013 werd Docker uitgebracht als open source project en groeide het snel uit tot de meest gebruikte containerisatie-engine ter wereld.
+In **maart 2013** werd **Docker **uitgebracht als open source project en groeide het snel uit tot de meest gebruikte containerisatie-engine ter wereld.
 
 Een groot voordeel van Docker is dat elke container opgeslagen kan worden als een image, lokaal of op Docker Hub, een publieke bibliotheek met duizenden kant-en-klare images.
 
-In 2019 werd versie 3 aangekondigd op DockerCon. Later dat jaar verkocht Docker zijn zakelijk product Docker Enterprise aan Mirantis, en haalde het bedrijf 35 miljoen dollar op via een investeringsronde.
+In **2019 ** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht **Docker ** zijn zakelijk product **Docker Enterprise** aan **Mirantis**, en haalde het bedrijf 35 miljoen dollar op via een investeringsronde.
 
 # Installatie-Instructies
 
