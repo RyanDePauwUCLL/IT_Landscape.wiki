@@ -23,7 +23,7 @@ Een container is een apart proces op je computer dat volledig is afgeschermd van
 
 5. Ten slotte in je Docker Desktop klik je op deze link (Port(s) 80:80):
 <div align="center">
-  <img width="980" height="586" alt="image" src="https://github.com/user-attachments/assets/8f4e2517-10d7-4ace-924e-6baaa84d87a5" />
+  <img width="700" height="450" alt="image" src="https://github.com/user-attachments/assets/8f4e2517-10d7-4ace-924e-6baaa84d87a5" />
 </div>
 
 
