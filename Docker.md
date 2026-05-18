@@ -22,7 +22,7 @@ Een container is een apart proces op je computer dat volledig is afgeschermd van
 <img width="981" height="304" alt="image" src="https://github.com/user-attachments/assets/dde9572b-bad6-4808-9651-25b86d191efa" />
 
 6. Dan krijg je deze pagina open
-<img width="1911" height="993" alt="image" src="https://github.com/user-attachments/assets/c1a85a8e-6e2b-46ca-848a-2d5c1d5255a7" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/c1a85a8e-6e2b-46ca-848a-2d5c1d5255a7" />
 
 
 
