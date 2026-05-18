@@ -10,7 +10,7 @@ Een container is een apart proces op je computer dat volledig is afgeschermd van
 
 1. Je installeert eerst Docker Desktop via deze link:
 
-https://www.docker.com/products/docker-desktop/
+* https://www.docker.com/products/docker-desktop/
 
 2. Na installatie open je Docker Desktop
 3. Dan voer je deze commando uit: "**wsl --update**" in je Terminal
