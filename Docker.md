@@ -14,11 +14,14 @@ Een container is een apart proces op je computer dat volledig is afgeschermd van
 
 2. Na installatie open je Docker Desktop
 3. Dan voer je deze commando uit: "**wsl --update**" in je Terminal
+4. Dan voer je deze commando uit om een Docker Desktop tutorial te starten: "**docker run -dp 80:80 docker/getting-started**"
 
 <img width="689" height="350" alt="image" src="https://github.com/user-attachments/assets/3b5a5051-1fd4-43c1-8a62-cad9fa59502a" />
 
-4. Dan voer je deze commando uit om Docker Desktop te starten: "**docker run -dp 80:80 docker/getting-started**"
-5. Dan open je browser en plak deze link in je zoekbalk: "**http://localhost/**"
+5. Dan in je Docker Desktop klik je op deze link (Port(s) 80:80):
+<img width="981" height="304" alt="image" src="https://github.com/user-attachments/assets/dde9572b-bad6-4808-9651-25b86d191efa" />
+
+
 
 
 
