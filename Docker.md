@@ -14,9 +14,9 @@ Wanneer een **container** wordt uitgevoerd, maakt deze gebruik van een geïsolee
 
 **Docker** werd ontwikkeld door **Solomon Hykes** als intern project bij **dotCloud**, een Frans bedrijf gespecialiseerd in Platform-as-a-Service. Samen met collega's **Andrea Luzzardi** en **Francois-Xavier Bourlet** bouwde hij Docker voort op de bestaande open source technologieën van **dotCloud**.
 
-In **maart 2013** werd **Docker **uitgebracht als open source project en groeide het snel uit tot de meest gebruikte containerisatie-engine ter wereld.
+In **maart 2013** werd **Docker** uitgebracht als open source project en groeide het snel uit tot de meest gebruikte containerisatie-engine ter wereld.
 
-Een groot voordeel van Docker is dat elke container opgeslagen kan worden als een image, lokaal of op Docker Hub, een publieke bibliotheek met duizenden kant-en-klare images.
+Een groot voordeel van **Docker** is dat elke container opgeslagen kan worden als een image, lokaal of op **Docker Hub**, een publieke bibliotheek met duizenden kant-en-klare images.
 
 In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht **Docker** zijn zakelijk product **Docker Enterprise** aan **Mirantis**, en haalde het bedrijf 35 miljoen dollar op via een investeringsronde.
 
