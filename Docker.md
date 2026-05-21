@@ -42,10 +42,14 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
   <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/3b5a5051-1fd4-43c1-8a62-cad9fa59502a" />
 </div>
 
+***
+
 5. Klik op de blauwe 80:80 link in de Port(s) kolom om de tutorial in je browser te openen:
 <div align="center">
   <img width="700" height="450" alt="image" src="https://github.com/user-attachments/assets/8f4e2517-10d7-4ace-924e-6baaa84d87a5" />
 </div>
+
+***
 
 6. Je ziet nu de officiële Docker Getting Started tutorial. Volg deze om meer te leren over containers.
 <div align="center">
