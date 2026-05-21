@@ -2,11 +2,11 @@
 
 **Docker** is een **Open Source platform** waarmee software-ontwikkelaars en IT-beheerders applicaties eenvoudig kunnen ontwikkelen, verpakken en distribueren in containers.
 
-# Wat is een Docker container?
+# Wat is een Docker container ?
 
 Een **container** is een apart proces op je computer dat volledig is afgeschermd van alle andere processen op de hostcomputer. Deze afscherming maakt gebruik van **kernel-namespaces** en cgroups, functies die al geruime tijd in **Linux** aanwezig zijn. Docker heeft ervoor gezorgd dat deze mogelijkheden toegankelijk en gebruiksvriendelijk zijn geworden.
 
-# Wat is een Docker Image
+# Wat is een Docker Image ?
 
 Wanneer een **container** wordt uitgevoerd, maakt deze gebruik van een geïsoleerd bestandssysteem. Dit aangepaste bestandssysteem wordt geleverd door een containerimage. Aangezien de image het bestandssysteem van de container bevat, moet deze alles bevatten wat nodig is om de applicatie uit te voeren: alle afhankelijkheden, configuraties, scripts, binaire bestanden, enzovoort. De image bevat ook andere configuratie-informatie voor de container, zoals omgevingsvariabelen, een standaardcommando dat moet worden uitgevoerd en andere metagegevens.
 
