@@ -77,7 +77,8 @@ Voorbeeld van een **Dockerfile**:
 
 1. `CMD ["node", "src/index.js"]` - Hiermee kun je het standaardprogramma instellen dat wordt uitgevoerd zodra je de container op basis van deze image start. Elk Dockerfile bevat slechts één `CMD`, en als er meerdere CMD’s zijn, wordt alleen de laatste CMD-instelling meegenomen.
 
-1. `docker build -t getting-started .` -  Deze commando bouwt nu de containerimage.
+1. Dan open je de terminal en voer je deze commando in:
+* `docker build -t getting-started .` -  Deze commando bouwt nu de containerimage.
 * `docker build` - het eigenlijke build-commando dat Docker opdracht geeft een image te bouwen vanuit een Dockerfile.
 * `-t getting-started` - de -t flag staat voor tag. Dit geeft de image een naam (getting-started)
 * `.` - de build context. De punt betekent "gebruik de huidige map". Docker stuurt alle bestanden in die map naar de build-engine, en zoekt daar ook de Dockerfile. Je kunt ook een ander pad opgeven, zoals ../myapp of /home/user/project.
