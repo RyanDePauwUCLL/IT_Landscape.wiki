@@ -60,7 +60,7 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 Een Dockerfile is simpelweg een tekstbestand met instructies dat wordt gebruikt om een containerimage te maken.
 
-Voorbeeld van een Dockerfile:
+Voorbeeld van een **Dockerfile**:
 
 <div align="center">
    <img width="658" height="121" alt="image" src="https://github.com/user-attachments/assets/5902960e-62c0-4ec0-845c-fd66aebc8f84" />
