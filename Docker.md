@@ -87,3 +87,7 @@ Voorbeeld van een **Dockerfile**:
 # Wat is een Docker Compose ?
 
 **Docker Compose** is een tool waarmee je eenvoudig multi-container Docker-applicaties kunt definiëren en beheren met behulp van een **YAML-configuratiebestand**. Met Docker Compose kun je de verschillende **services, netwerkinstellingen, volumes en andere configuratie-opties** van je applicatie specificeren, waardoor het gemakkelijker wordt om complexe applicatiestacks te bouwen en te implementeren.
+
+# Waarvoor is Docker Compose gebruikt ?
+
+**Docker Compose** maakt het gemakkelijk om de configuratie van je applicatie te definiëren en te beheren met behulp van een eenvoudige **YAML-syntax**. Voor lokale ontwikkeling is **Docker Compose** ook heel sterk: het maakt het gemakkelijk om je applicatie lokaal te ontwikkelen en te testen door alle benodigde services in containers uit te voeren. Docker Compose maakt het ook gemakkelijk om je applicatie te implementeren op elke Docker-compatibele omgeving, of het nu gaat om **lokale ontwikkelmachines, staging- of test-omgevingen of productieclusters**.
