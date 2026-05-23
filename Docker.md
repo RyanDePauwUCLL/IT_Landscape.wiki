@@ -83,3 +83,7 @@ Voorbeeld van een **Dockerfile**:
 * `docker build` - het eigenlijke build-commando dat Docker opdracht geeft een image te bouwen vanuit een Dockerfile.
 * `-t getting-started` - de -t flag staat voor tag. Dit geeft de image een naam (getting-started)
 * `.` - de build context. De punt betekent "gebruik de huidige map". Docker stuurt alle bestanden in die map naar de build-engine, en zoekt daar ook de Dockerfile. Je kunt ook een ander pad opgeven, zoals ../myapp of /home/user/project.
+
+# Wat is een Docker Compose ?
+
+**Docker Compose** is een tool waarmee je eenvoudig multi-container Docker-applicaties kunt definiëren en beheren met behulp van een **YAML-configuratiebestand**. Met Docker Compose kun je de verschillende **services, netwerkinstellingen, volumes en andere configuratie-opties** van je applicatie specificeren, waardoor het gemakkelijker wordt om complexe applicatiestacks te bouwen en te implementeren.
