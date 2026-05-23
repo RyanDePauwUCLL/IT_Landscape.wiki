@@ -62,8 +62,8 @@ Een Dockerfile is simpelweg een tekstbestand met instructies dat wordt gebruikt 
 
 Voorbeeld van een Dockerfile:
 
-`FROM node:18-alpine
-WORKDIR /app
-COPY . .
-RUN yarn install --production
-CMD ["node", "src/index.js"]`
+`FROM node:18-alpine`
+`WORKDIR /app`
+`COPY . .`
+`RUN yarn install --production`
+`CMD ["node", "src/index.js"]`
