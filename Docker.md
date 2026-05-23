@@ -62,12 +62,12 @@ Een Dockerfile is simpelweg een tekstbestand met instructies dat wordt gebruikt 
 
 Voorbeeld van een Dockerfile:
 
-`FROM node:18-alpine`
+`FROM node:18-alpine` - Hiermee definieert u een basis voor uw afbeelding.
 
-`WORKDIR /app`
+`WORKDIR /app` - Stelt de werkdirectory in voor alle `RUN`-, `CMD`-, `ENTRYPOINT`-, `COPY`- en `ADD`-instructies die hierop volgen in het Dockerfile.
 
-`COPY . .`
+`COPY . .` - Kopieert nieuwe bestanden of mappen uit `<src>` en voegt deze toe aan het bestandssysteem van de container op het pad `<dest>`.
 
-`RUN yarn install --production`
+`RUN yarn install --production` - Voert alle opdrachten uit in een nieuwe laag bovenop de huidige afbeelding en slaat het resultaat op. `RUN` beschikt ook over een shell-variant voor het uitvoeren van opdrachten.
 
-`CMD ["node", "src/index.js"]`
+`CMD ["node", "src/index.js"]` - Hiermee kun je het standaardprogramma instellen dat wordt uitgevoerd zodra je de container op basis van deze image start. Elk Dockerfile bevat slechts één CMD, en als er meerdere CMD’s zijn, wordt alleen de laatste CMD-instelling meegenomen.
