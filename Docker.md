@@ -67,15 +67,15 @@ Voorbeeld van een **Dockerfile**:
 </div>
 
 
-`FROM node:18-alpine` - Hiermee definieert u een basis voor uw afbeelding.
+1. `FROM node:18-alpine` - Hiermee definieert u een basis voor uw afbeelding.
 
-`WORKDIR /app` - Stelt de werkdirectory in voor alle `RUN`-, `CMD`-, `ENTRYPOINT`-, `COPY`- en `ADD`-instructies die hierop volgen in het Dockerfile.
+1. `WORKDIR /app` - Stelt de werkdirectory in voor alle `RUN`-, `CMD`-, `ENTRYPOINT`-, `COPY`- en `ADD`-instructies die hierop volgen in het Dockerfile.
 
-`COPY . .` - Kopieert nieuwe bestanden of mappen uit `<src>` en voegt deze toe aan het bestandssysteem van de container op het pad `<dest>`.
+1. `COPY . .` - Kopieert nieuwe bestanden of mappen uit `<src>` en voegt deze toe aan het bestandssysteem van de container op het pad `<dest>`.
 
-`RUN yarn install --production` - Voert alle opdrachten uit in een nieuwe laag bovenop de huidige afbeelding en slaat het resultaat op. `RUN` beschikt ook over een shell-variant voor het uitvoeren van opdrachten.
+1. `RUN yarn install --production` - Voert alle opdrachten uit in een nieuwe laag bovenop de huidige afbeelding en slaat het resultaat op. `RUN` beschikt ook over een shell-variant voor het uitvoeren van opdrachten.
 
-`CMD ["node", "src/index.js"]` - Hiermee kun je het standaardprogramma instellen dat wordt uitgevoerd zodra je de container op basis van deze image start. Elk Dockerfile bevat slechts één `CMD`, en als er meerdere CMD’s zijn, wordt alleen de laatste CMD-instelling meegenomen.
+1. `CMD ["node", "src/index.js"]` - Hiermee kun je het standaardprogramma instellen dat wordt uitgevoerd zodra je de container op basis van deze image start. Elk Dockerfile bevat slechts één `CMD`, en als er meerdere CMD’s zijn, wordt alleen de laatste CMD-instelling meegenomen.
 
 `docker build -t getting-started .` -  Deze commando bouwt nu de containerimage.
 * `docker build` - het eigenlijke build-commando dat Docker opdracht geeft een image te bouwen vanuit een Dockerfile.
