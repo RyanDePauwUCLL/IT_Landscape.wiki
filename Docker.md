@@ -55,3 +55,15 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 <div align="center">
   <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/c1a85a8e-6e2b-46ca-848a-2d5c1d5255a7" />
 </div>
+
+# Wat is een Docker File ?
+
+Een Dockerfile is simpelweg een tekstbestand met instructies dat wordt gebruikt om een containerimage te maken.
+
+Voorbeeld van een Dockerfile:
+
+`FROM node:18-alpine
+WORKDIR /app
+COPY . .
+RUN yarn install --production
+CMD ["node", "src/index.js"]`
