@@ -66,6 +66,7 @@ Voorbeeld van een **Dockerfile**:
    <img width="658" height="121" alt="image" src="https://github.com/user-attachments/assets/5902960e-62c0-4ec0-845c-fd66aebc8f84" />
 </div>
 
+
 `FROM node:18-alpine` - Hiermee definieert u een basis voor uw afbeelding.
 
 `WORKDIR /app` - Stelt de werkdirectory in voor alle `RUN`-, `CMD`-, `ENTRYPOINT`-, `COPY`- en `ADD`-instructies die hierop volgen in het Dockerfile.
@@ -76,6 +77,7 @@ Voorbeeld van een **Dockerfile**:
 
 `CMD ["node", "src/index.js"]` - Hiermee kun je het standaardprogramma instellen dat wordt uitgevoerd zodra je de container op basis van deze image start. Elk Dockerfile bevat slechts één `CMD`, en als er meerdere CMD’s zijn, wordt alleen de laatste CMD-instelling meegenomen.
 
-Open dan een terminal en ga naar de map met de Dockerfile. Bouw nu de containerimage met het commando `docker build`.
-
-`docker build -t getting-started .`
+`docker build -t getting-started .` -  Deze commando bouwt nu de containerimage.
+* `docker build` - het eigenlijke build-commando dat Docker opdracht geeft een image te bouwen vanuit een Dockerfile.
+* `-t getting-started` - de -t flag staat voor tag. Dit geeft de image een naam (getting-started)
+* `.` - de build context. De punt betekent "gebruik de huidige map". Docker stuurt alle bestanden in die map naar de build-engine, en zoekt daar ook de Dockerfile. Je kunt ook een ander pad opgeven, zoals ../myapp of /home/user/project.
