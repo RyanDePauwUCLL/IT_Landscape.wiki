@@ -69,7 +69,7 @@ Voorbeeld van een **Dockerfile**:
 
 1. `FROM node:18-alpine` - Hiermee definieert u een basis voor uw afbeelding.
 
-1. `WORKDIR /app` - Stelt de werkdirectory in voor alle `RUN`-, `CMD`-, `ENTRYPOINT`-, `COPY`- en `ADD`-instructies die hierop volgen in het Dockerfile.
+1. `WORKDIR /app` - Stelt de werkdirectory in voor alle `RUN`, `CMD`, `ENTRYPOINT`, `COPY` en `ADD` instructies die hierop volgen in het Dockerfile.
 
 1. `COPY . .` - Kopieert nieuwe bestanden of mappen uit `<src>` en voegt deze toe aan het bestandssysteem van de container op het pad `<dest>`.
 
