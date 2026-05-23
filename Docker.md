@@ -75,3 +75,7 @@ Voorbeeld van een **Dockerfile**:
 `RUN yarn install --production` - Voert alle opdrachten uit in een nieuwe laag bovenop de huidige afbeelding en slaat het resultaat op. `RUN` beschikt ook over een shell-variant voor het uitvoeren van opdrachten.
 
 `CMD ["node", "src/index.js"]` - Hiermee kun je het standaardprogramma instellen dat wordt uitgevoerd zodra je de container op basis van deze image start. Elk Dockerfile bevat slechts één `CMD`, en als er meerdere CMD’s zijn, wordt alleen de laatste CMD-instelling meegenomen.
+
+Open dan een terminal en ga naar de map met de Dockerfile. Bouw nu de containerimage met het commando `docker build`.
+
+`docker build -t getting-started .`
