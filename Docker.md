@@ -58,7 +58,7 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 # Wat is een Docker File ?
 
-Een Dockerfile is simpelweg een tekstbestand met instructies dat wordt gebruikt om een containerimage te maken.
+Een **Dockerfile **is simpelweg een tekstbestand met instructies dat wordt gebruikt om een containerimage te maken.
 
 Voorbeeld van een **Dockerfile**:
 
@@ -79,7 +79,7 @@ Voorbeeld van een **Dockerfile**:
 
 1. Dan open je de terminal en voer je deze commando in:
 
-`docker build -t getting-started .` -  Deze commando bouwt nu de containerimage.
+`**docker build -t getting-started .**` -  Deze commando bouwt nu de containerimage.
 * `docker build` - het eigenlijke build-commando dat Docker opdracht geeft een image te bouwen vanuit een Dockerfile.
 * `-t getting-started` - de -t flag staat voor tag. Dit geeft de image een naam (getting-started)
 * `.` - de build context. De punt betekent "gebruik de huidige map". Docker stuurt alle bestanden in die map naar de build-engine, en zoekt daar ook de Dockerfile. Je kunt ook een ander pad opgeven, zoals ../myapp of /home/user/project.
