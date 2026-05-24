@@ -53,6 +53,18 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 # Basiscommando's
 
+1. Haal de ID van de container op met het commando `docker ps`
+
+`docker ps`
+
+1. Gebruik het commando `docker stop` om de container te stoppen
+
+`docker stop <the-container-id>`
+
+1. Zodra de container is gestopt, kun je deze verwijderen met het commando `docker rm`
+
+`docker rm <the-container-id>`
+
 6. Je ziet nu de officiële Docker Getting Started tutorial. Volg deze om meer te leren over containers.
 <div align="center">
   <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/c1a85a8e-6e2b-46ca-848a-2d5c1d5255a7" />
