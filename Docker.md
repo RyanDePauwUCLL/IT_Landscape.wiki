@@ -51,6 +51,8 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 ***
 
+# Basiscommando's
+
 6. Je ziet nu de officiële Docker Getting Started tutorial. Volg deze om meer te leren over containers.
 <div align="center">
   <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/c1a85a8e-6e2b-46ca-848a-2d5c1d5255a7" />
@@ -58,7 +60,7 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 # Wat is een Docker File ?
 
-Een **Dockerfile **is simpelweg een tekstbestand met instructies dat wordt gebruikt om een containerimage te maken.
+Een **Dockerfile** is simpelweg een tekstbestand met instructies dat wordt gebruikt om een containerimage te maken.
 
 Voorbeeld van een **Dockerfile**:
 
