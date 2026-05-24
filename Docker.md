@@ -76,7 +76,7 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 * `docker rm <the-container-id>`
 
-* `docker rm -f <the-container-id>` - "`-f`" dwingt het Docker om de container eerst te stoppen en daarna meteen te verwijderen, in één stap.
+* `docker rm -f <the-container-id>` - De `-f` dwingt het Docker om de container eerst te stoppen en daarna meteen te verwijderen, in één stap.
 
 <div align="center">
 <img width="1004" height="390" alt="image" src="https://github.com/user-attachments/assets/8f6a3e05-0f7d-491c-8363-db939f4997db" />
