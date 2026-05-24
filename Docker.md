@@ -60,19 +60,19 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 1. Haal de ID van de container op met het commando `docker ps`
 
-* `docker ps`
+`docker ps`
 
 <img width="1219" height="59" alt="image" src="https://github.com/user-attachments/assets/0c3b245d-ac2c-44ea-8102-7e10b06c2de4" />
 
 2. Gebruik het commando `docker stop` om de container te stoppen
 
-* `docker stop <the-container-id>`
+`docker stop <the-container-id>`
 
 <img width="390" height="41" alt="image" src="https://github.com/user-attachments/assets/4660b23b-89e6-4150-bde1-f570d4b2d8b4" />
 
 3. Zodra de container is gestopt, kun je deze verwijderen met het commando `docker rm`
 
-* `docker rm <the-container-id>`
+`docker rm <the-container-id>`
 
 # Wat is een Docker File ?
 
