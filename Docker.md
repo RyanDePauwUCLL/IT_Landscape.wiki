@@ -60,7 +60,7 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 # Basiscommando's
 
-1. Haal de ID van de container op met het commando `docker ps`
+1. `docker ps` toont een lijst van alle actief draaiende containers op je machine.
 
 * `docker ps`
 
@@ -72,15 +72,15 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 <img width="390" height="41" alt="image" src="https://github.com/user-attachments/assets/4660b23b-89e6-4150-bde1-f570d4b2d8b4" />
 
-3. Met deze commando kan je een container verwijderen met de container-id:
+3. Deze commando verwijdert een gestopte container.
 
 * `docker rm <the-container-id>`
 
+* `docker rm -f <the-container-id>` - `-f` dwingt het Docker om de container eerst te stoppen en daarna meteen te verwijderen, in één stap.
+
 <img width="1004" height="390" alt="image" src="https://github.com/user-attachments/assets/8f6a3e05-0f7d-491c-8363-db939f4997db" />
 
-
 ***
-
 
 # Wat is een Docker File ?
 
