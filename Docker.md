@@ -60,19 +60,23 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 # Basiscommando's
 
-`docker ps` toont een lijst van alle actief draaiende containers op je machine.
+Deze commando toont een lijst van alle actief draaiende containers op je machine:
 
 * `docker ps`
 
 <img width="1219" height="59" alt="image" src="https://github.com/user-attachments/assets/0c3b245d-ac2c-44ea-8102-7e10b06c2de4" />
 
-Gebruik het commando `docker stop` om de container te stoppen
+***
+
+Deze commando stuurt een signaal naar de container om netjes af te sluiten:
 
 * `docker stop <the-container-id>`
 
 <img width="390" height="41" alt="image" src="https://github.com/user-attachments/assets/4660b23b-89e6-4150-bde1-f570d4b2d8b4" />
 
-Deze commando verwijdert een gestopte container.
+***
+
+Deze commando verwijdert een gestopte container:
 
 * `docker rm <the-container-id>`
 
