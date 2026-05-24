@@ -105,6 +105,8 @@ Voorbeeld van een **Dockerfile**:
 
 1. `CMD ["node", "src/index.js"]` - Hiermee kun je het standaardprogramma instellen dat wordt uitgevoerd zodra je de container op basis van deze image start. Elk Dockerfile bevat slechts één `CMD`, en als er meerdere CMD’s zijn, wordt alleen de laatste CMD-instelling meegenomen.
 
+***
+
 1. Dan open je de terminal en voer je deze commando in:
 
 `docker build -t getting-started .` -  Deze commando bouwt nu de containerimage.
