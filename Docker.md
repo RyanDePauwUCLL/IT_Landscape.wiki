@@ -62,11 +62,11 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 * `docker ps`
 
-1. Gebruik het commando `docker stop` om de container te stoppen
+2. Gebruik het commando `docker stop` om de container te stoppen
 
 * `docker stop <the-container-id>`
 
-1. Zodra de container is gestopt, kun je deze verwijderen met het commando `docker rm`
+3. Zodra de container is gestopt, kun je deze verwijderen met het commando `docker rm`
 
 * `docker rm <the-container-id>`
 
