@@ -70,8 +70,6 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 <img width="390" height="41" alt="image" src="https://github.com/user-attachments/assets/4660b23b-89e6-4150-bde1-f570d4b2d8b4" />
 
-<img width="1004" height="390" alt="image" src="https://github.com/user-attachments/assets/33c9a8eb-bab8-4f44-ae9c-4641e1ef6741" />
-
 3. Met deze commando kan je een container verwijderen met de container-id:
 
 * `docker rm <the-container-id>`
