@@ -56,6 +56,8 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
   <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/c1a85a8e-6e2b-46ca-848a-2d5c1d5255a7" />
 </div>
 
+***
+
 # Basiscommando's
 
 1. Haal de ID van de container op met het commando `docker ps`
