@@ -2,11 +2,11 @@
 
 **Docker** is een **Open Source platform** waarmee software-ontwikkelaars en IT-beheerders applicaties eenvoudig kunnen ontwikkelen, verpakken en distribueren in containers.
 
-# Wat is een Docker container ?
+# Wat is een docker container ?
 
 Een **container** is een apart proces op je computer dat volledig is afgeschermd van alle andere processen op de hostcomputer. Deze afscherming maakt gebruik van **kernel-namespaces** en cgroups, functies die al geruime tijd in **Linux** aanwezig zijn. Docker heeft ervoor gezorgd dat deze mogelijkheden toegankelijk en gebruiksvriendelijk zijn geworden.
 
-# Wat is een Docker Image ?
+# Wat is een docker image ?
 
 Wanneer een **container** wordt uitgevoerd, maakt deze gebruik van een geïsoleerd bestandssysteem. Dit aangepaste bestandssysteem wordt geleverd door een containerimage. Aangezien de image het bestandssysteem van de container bevat, moet deze alles bevatten wat nodig is om de applicatie uit te voeren: alle afhankelijkheden, configuraties, scripts, binaire bestanden, enzovoort. De image bevat ook andere configuratie-informatie voor de container, zoals omgevingsvariabelen, een standaardcommando dat moet worden uitgevoerd en andere metagegevens.
 
@@ -56,9 +56,9 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 # Basiscommando's
 
-Een Docker volume is een manier om data buiten de container op te slaan, zodat die data niet verloren gaat als de container stopt of verwijderd wordt.
+Een docker volume is een manier om data buiten de container op te slaan, zodat die data niet verloren gaat als de container stopt of verwijderd wordt.
 
-* `Docker volume create <name-of-your-volume>`
+* `docker volume create <name-of-your-volume>`
 
 <img width="450" height="48" alt="image" src="https://github.com/user-attachments/assets/5302b3b7-8866-47c2-bc43-068720f972f6" />
 
@@ -200,7 +200,7 @@ Voorbeeld van een **Dockerfile**:
 
 ***
 
-6. Als je een Dockerfile hebt, kun je er een Docker image van bouwen door het volgende commando in je terminal uit te voeren:
+6. Als je een Dockerfile hebt, kun je er een `docker image` van bouwen door het volgende commando in je terminal uit te voeren:
 
 `docker build -t getting-started .` -  Deze commando bouwt nu de containerimage.
 * `docker build` - het eigenlijke build-commando dat Docker opdracht geeft een image te bouwen vanuit een Dockerfile.
