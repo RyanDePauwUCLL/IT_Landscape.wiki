@@ -107,7 +107,7 @@ Voorbeeld van een **Dockerfile**:
 
 ***
 
-6. Dan open je de terminal en voer je deze commando in:
+6. Als je een Dockerfile hebt, voer je het door deze commando in je terminal uit te voeren:
 
 `docker build -t getting-started .` -  Deze commando bouwt nu de containerimage.
 * `docker build` - het eigenlijke build-commando dat Docker opdracht geeft een image te bouwen vanuit een Dockerfile.
