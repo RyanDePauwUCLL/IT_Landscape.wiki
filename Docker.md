@@ -58,17 +58,18 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 Een Docker volume is een manier om data buiten de container op te slaan, zodat die data niet verloren gaat als de container stopt of verwijderd wordt.
 
-`Docker volume create <name-of-your-volume>`
+* `Docker volume create <name-of-your-volume>`
 
 <img width="450" height="48" alt="image" src="https://github.com/user-attachments/assets/5302b3b7-8866-47c2-bc43-068720f972f6" />
 
 Daarna ga je de volume runnen met deze commando:
 
-`Docker run -v <name-of-your-volume>:/app/data <name-of-your-app>`
+* `Docker run -v <name-of-your-volume>:/app/data <name-of-your-app>`
 
 <img width="881" height="463" alt="image" src="https://github.com/user-attachments/assets/7f91487f-753f-49f5-9ab6-08ed1c74e059" />
 
-Het probleem zonder volumes:
+**Het probleem zonder volumes:**
+
 Alles wat je in een container opslaat, verdwijnt zodra de container wordt verwijderd.
 
 **Wanneer gebruik je het?**
