@@ -67,17 +67,17 @@ Daarna ga je de volume runnen met deze commando:
 Het probleem zonder volumes:
 Alles wat je in een container opslaat, verdwijnt zodra de container wordt verwijderd.
 
-Wanneer gebruik je het?
+**Wanneer gebruik je het?**
 
-* Database data (MySQL, PostgreSQL)
-* Configuratiebestanden die je wilt bewaren
-* Bestanden delen tussen meerdere containers
+> *** Database data (MySQL, PostgreSQL)**
+> *** Configuratiebestanden die je wilt bewaren**
+> *** Bestanden delen tussen meerdere containers**
 
 Andere handige docker volume commando's:
 
 * `docker volume ls` - Alle volumes bekijken in een lijst door `ls`
 * `docker volume inspect <ur-volume>` - details van een volume
-* docker volume rm <ur-volume> - Volume verwijderen
+* `docker volume rm <ur-volume>`- Volume verwijderen
 
 ***
 
