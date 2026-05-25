@@ -160,6 +160,14 @@ Deze commando toont alle netwerken die bekend zijn bij de Docker Engine:
 * `docker network ls --filter driver=bridge` - Filtert op driver type
 * `docker network ls --no-trunc` - Toont de volledige ID's van de network bv. **a1b2c3d4e5f6**
 
+<img width="977" height="477" alt="image" src="https://github.com/user-attachments/assets/881546e9-04cb-4af9-8b22-1d4cfd694e43" />
+
+Als je nog geen netwerk hebt, kun je er een aanmaken met het volgende commando:
+
+* `docker network create <network-name>`
+
+<img width="630" height="56" alt="image" src="https://github.com/user-attachments/assets/018280f6-64bc-4c7e-af0e-78e016b2be29" />
+
 ***
 
 # Wat is een Docker File ?
