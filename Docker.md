@@ -106,6 +106,9 @@ Deze commando toont alle images die je lokaal hebt staan:
 
 `docker images`
 
+<img width="1096" height="102" alt="image" src="https://github.com/user-attachments/assets/0555ccd3-2803-46fe-8d73-5a3069538850" />
+
+
 ***
 
 Deze commando toont een lijst van alle actief draaiende containers op je machine:
@@ -133,6 +136,29 @@ Deze commando verwijdert een gestopte container:
 <div align="center">
 <img width="1004" height="390" alt="image" src="https://github.com/user-attachments/assets/8f6a3e05-0f7d-491c-8363-db939f4997db" />
 </div>
+
+***
+
+Deze commando stopt en herstart een of meer containers:
+
+* `docker restart <options> <container>`
+
+**Opties:**
+
+* `docker restart -t 10 <container>`
+* `docker restart -s SIGTERM 10 <container>`
+
+***
+
+Deze commando toont alle netwerken die bekend zijn bij de Docker Engine:
+
+* `docker network ls <options>`
+
+**Opties:**
+
+* `docker network ls -q` - Toont alleen de network ID's
+* `docker network ls --filter driver=bridge` - Filtert op driver type
+* `docker network ls --no-trunc` - Toont de volledige ID's van de network bv. **a1b2c3d4e5f6**
 
 ***
 
