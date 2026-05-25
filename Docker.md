@@ -56,6 +56,24 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 # Basiscommando's
 
+Deze commando toont de laatste version van je Docker:
+
+* `docker--version`
+
+<img width="366" height="49" alt="image" src="https://github.com/user-attachments/assets/df34d922-c649-4f69-bc50-952580fe3129" />
+
+***
+
+Deze commando downloadt een Docker image van een registry (standaard Docker Hub) naar je lokale machine:
+
+* `docker pull <image>`
+
+Vb.
+
+<img width="889" height="358" alt="image" src="https://github.com/user-attachments/assets/815e2609-6636-492e-a027-eef117012d7d" />
+
+***
+
 Deze commando toont een lijst van alle actief draaiende containers op je machine:
 
 * `docker ps`
@@ -107,7 +125,7 @@ Voorbeeld van een **Dockerfile**:
 
 ***
 
-6. Als je een Dockerfile hebt, voer je het door deze commando in je terminal uit te voeren:
+6. Als je een Dockerfile hebt, kun je er een Docker image van bouwen door het volgende commando in je terminal uit te voeren:
 
 `docker build -t getting-started .` -  Deze commando bouwt nu de containerimage.
 * `docker build` - het eigenlijke build-commando dat Docker opdracht geeft een image te bouwen vanuit een Dockerfile.
