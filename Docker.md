@@ -56,6 +56,31 @@ In **2019** werd versie 3 aangekondigd op **DockerCon**. Later dat jaar verkocht
 
 # Basiscommando's
 
+Een Docker volume is een manier om data buiten de container op te slaan, zodat die data niet verloren gaat als de container stopt of verwijderd wordt.
+
+`Docker volume create <name-of-your-volume>`
+
+Daarna ga je de volume runnen met deze commando:
+
+`Docker run -v <name-of-your-volume>:/app/data <name-of-your-app>`
+
+Het probleem zonder volumes:
+Alles wat je in een container opslaat, verdwijnt zodra de container wordt verwijderd.
+
+Wanneer gebruik je het?
+
+* Database data (MySQL, PostgreSQL)
+* Configuratiebestanden die je wilt bewaren
+* Bestanden delen tussen meerdere containers
+
+Andere handige docker volume commando's:
+
+* `docker volume ls` - Alle volumes bekijken in een lijst door `ls`
+* `docker volume inspect <ur-volume>` - details van een volume
+* docker volume rm <ur-volume> - Volume verwijderen
+
+***
+
 Deze commando toont de laatste version van je Docker:
 
 * `docker--version`
