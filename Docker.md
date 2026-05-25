@@ -78,7 +78,7 @@ Alles wat je in een container opslaat, verdwijnt zodra de container wordt verwij
 * Configuratiebestanden die je wilt bewaren
 * Bestanden delen tussen meerdere containers
 
-Andere handige docker volume commando's:
+**Andere handige docker volume commando's:**
 
 * `docker volume ls` - Alle volumes bekijken in een lijst door `ls`
 * `docker volume inspect <ur-volume>` - details van een volume
