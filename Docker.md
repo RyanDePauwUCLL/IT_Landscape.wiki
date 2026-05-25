@@ -104,10 +104,17 @@ Vb.
 
 Deze commando toont alle images die je lokaal hebt staan:
 
-`docker images`
+* `docker images`
 
 <img width="1096" height="102" alt="image" src="https://github.com/user-attachments/assets/0555ccd3-2803-46fe-8d73-5a3069538850" />
 
+Het kan ook in een list:
+
+* `docker images ls`
+
+Deze commando verwijdert een of meer images van je systeem:
+
+* `docker image rm <options> image <image...>` - Je kan ook een optie toevoegen `-f` gebruiken deze verwijdert de image zelfs als een container deze nog gebruikt.
 
 ***
 
