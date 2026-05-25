@@ -102,6 +102,10 @@ Vb.
 
 <img width="889" height="358" alt="image" src="https://github.com/user-attachments/assets/815e2609-6636-492e-a027-eef117012d7d" />
 
+Deze commando toont alle images die je lokaal hebt staan:
+
+`docker images`
+
 ***
 
 Deze commando toont een lijst van alle actief draaiende containers op je machine:
