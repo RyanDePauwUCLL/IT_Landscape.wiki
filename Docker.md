@@ -1,6 +1,8 @@
 # Wat is Docker ?
 
-**Docker** is een **Open Source platform** waarmee software-ontwikkelaars en IT-beheerders applicaties eenvoudig kunnen ontwikkelen, verpakken en distribueren in containers.
+**Docker** is een **open source platform** dat de manier waarop we **software bouwen, implementeren en beheren** compleet heeft veranderd. Dankzij de **Docker** containertechnologie kunnen ontwikkelaars applicaties verpakken in gestandaardiseerde eenheden, klaar voor eenvoudige implementatie.
+
+Deze containers bevatten alles wat nodig is om een applicatie te laten draaien, van code tot dependencies.
 
 # Wat is een docker container ?
 
