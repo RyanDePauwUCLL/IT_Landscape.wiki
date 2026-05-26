@@ -66,7 +66,7 @@ Een docker volume is een manier om data buiten de container op te slaan, zodat d
 
 Daarna ga je de volume runnen met deze commando:
 
-* `Docker run -v <name-of-your-volume>:/app/data <name-of-your-app>`
+* `docker run -v <name-of-your-volume>:/app/data <name-of-your-app>`
 
 <img width="881" height="463" alt="image" src="https://github.com/user-attachments/assets/7f91487f-753f-49f5-9ab6-08ed1c74e059" />
 
@@ -90,7 +90,7 @@ Alles wat je in een container opslaat, verdwijnt zodra de container wordt verwij
 
 Deze commando toont de laatste version van je Docker:
 
-* `docker--version`
+* `docker --version`
 
 <img width="366" height="49" alt="image" src="https://github.com/user-attachments/assets/df34d922-c649-4f69-bc50-952580fe3129" />
 
@@ -110,9 +110,9 @@ Deze commando toont alle images die je lokaal hebt staan:
 
 <img width="1096" height="102" alt="image" src="https://github.com/user-attachments/assets/0555ccd3-2803-46fe-8d73-5a3069538850" />
 
-Het kan ook in een list:
+**Het kan ook in een list:**
 
-* `docker images ls`
+* `docker image ls`
 
 Deze commando verwijdert een of meer images van je systeem:
 
@@ -262,3 +262,26 @@ Voorbeeld van een **Dockerfile**:
 * `volumes:`
   `shared-volume:` - Maakt een **gedeeld volume** aan dat door beide containers gebruikt wordt. Bestanden die app **wegschrijft** naar **/app/data** zijn beschikbaar voor **web via /usr/share/nginx/html** en omgekeerd.
 
+**Service 3: Database (Als je een Database hebt)**
+
+<img width="658" height="184" alt="image" src="https://github.com/user-attachments/assets/3c07c1dd-d60a-46e1-bbae-2308b7f343bf" />
+
+* `environment:`
+  `- POSTGRES_USER=user`
+  `- POSTGRES_PASSWORD=pass` - Via environment geef je die informatie mee bij het opstarten van de container, anders kun je niet verbinden met de database.
+
+Voeg ook een `.env` aan je `.gitignore`
+*`.env`
+
+## Belangrijkste Docker Compose commando's
+
+* `docker compose up` - Start **alle services uit docker-compose.yml**. **Maakt containers, netwerken en volumes** aan als ze nog niet bestaan. Voeg `-d` toe om op de achtergrond te draaien.
+* `docker compose down` - **Stopt en verwijdert alle containers en netwerken**.
+* `docker compose ps` - **Toont** alle **containers van de applicatie** met hun **status**.
+* `docker compose logs` - Toont **logs** van de **services**. Voeg de servicenaam toe om te **filteren**.
+* `docker compose exec` - Voert een commando uit binnen een **draaiende container**.
+* `docker compose build` - **Bouwt images** opnieuw op na wijzigingen in de **Dockerfile**.
+* `docker compose pull` - Downloadt de nieuwste images van **Docker Hub**.
+* `docker compose start` - Herstart gestopte **containers** zonder ze opnieuw aan te maken.
+* `docker compose stop` - Stopt containers maar **bewaart** ze. Later opnieuw starten met `docker compose start`.
+* `docker compose config` - **Valideert** en toont de **configuratie** van **docker-compose.yml**.
