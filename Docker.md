@@ -219,40 +219,46 @@ Voorbeeld van een **Dockerfile**:
 
 **Docker Compose** maakt het gemakkelijk om de configuratie van je applicatie te definiëren en te beheren met behulp van een eenvoudige **YAML-syntax**. Voor lokale ontwikkeling is **Docker Compose** ook heel sterk: het maakt het gemakkelijk om je applicatie lokaal te ontwikkelen en te testen door alle benodigde services in containers uit te voeren. Docker Compose maakt het ook gemakkelijk om je applicatie te implementeren op elke Docker-compatibele omgeving, of het nu gaat om **lokale ontwikkelmachines, staging- of test-omgevingen of productieclusters**.
 
-**Voorbeeld van een docker-compose.yml:**
+## **Voorbeeld van een docker-compose.yml:**
+
+[GeeksForGeeks](https://www.geeksforgeeks.org/devops/docker-compose/)
 
 <img width="582" height="766" alt="image" src="https://github.com/user-attachments/assets/9ec99dda-75ae-4e73-bee3-981c1321b4ee" />
 
 * `version: '3.8'` - Geeft aan welke versie van Docker Compose syntax gebruikt wordt
 
-**Services**
+## **Services**
 
 **Service 1: Web**
 
+<img width="417" height="272" alt="image" src="https://github.com/user-attachments/assets/1142f3b1-2aaf-474d-88f5-7e11e9b7f5b8" />
+
 * `web:`
-    `image: nginx:latest` - Gebruikt de officiële Nginx webserver image, altijd de nieuwste versie.
+    `image: nginx:latest` - Gebruikt de officiële **Nginx webserver image**, altijd de nieuwste versie.
 * `ports: - "80:80"` - Koppelt met de poort **80 van je computer aan poort** 80 van de container. Je kan de website bereiken via **"localhost:8080"**
-* `networks: - frontend` - Verbindt deze container met het frontend netwerk zodat het kan communiceren met de app container.
+* `networks: - frontend` - Verbindt deze container met het frontend netwerk zodat het kan **communiceren** met de **app container**.
 * `volumes:`
-    `- shared-volume:/usr/share/nginx/html` - Koppelt het gedeeld volume aan de map waar Nginx zijn bestanden verwacht. Zo kan de app container bestanden aanleveren die Nginx dan serveert.
+    `- shared-volume:/usr/share/nginx/html` - **Koppelt het gedeeld **volume aan de map waar **Nginx** zijn bestanden verwacht. Zo kan de app container bestanden aanleveren die **Nginx** dan serveert.
 * `depends_on:`
-    `- app` - De web container wacht tot de app container opgestart is.
+    `- app` - De **web container** wacht tot de app container opgestart is.
 
 ***
 
-**Service 2: app**
+**Service 2: app (Backend)**
+
+<img width="448" height="210" alt="image" src="https://github.com/user-attachments/assets/dc17746e-4703-4b15-ade4-d4349391cf77" />
 
 * `app:`
-  `image: node:14` - Gebruikt de officiële Node.js image versie 14.
-* `working_dir: /app` - Stelt de werkmap in op /app. Alle commando's worden vanuit deze map uitgevoerd.
-* `command: node server.js` - Voert dit commando uit wanneer de container opstart, namelijk de Node.js server starten.
+  `image: node:14` - Gebruikt de officiële **Node.js** image versie 14.
+* `working_dir: /app` - Stelt de werkmap in op **/app**. Alle commando's worden vanuit deze map uitgevoerd.
+* `command: node server.js` - Voert dit commando uit wanneer de container opstart, namelijk de **Node.js** server starten.
 * `networks:`
     `- frontend` - Verbindt ook deze container met het frontend netwerk zodat web en app met elkaar kunnen praten.
 * `volumes:`
-    `- shared-volume:/app/data` - Koppelt hetzelfde gedeeld volume aan /app/data. Bestanden die hier aangemaakt worden, zijn ook zichtbaar voor de web container.
+    `- shared-volume:/app/data` - Koppelt hetzelfde gedeeld volume aan **/app/data**. Bestanden die hier aangemaakt worden, zijn ook zichtbaar voor de web container.
 * `networks:`
   `frontend:`
-    `driver: bridge` - Maakt een netwerk aan met de naam frontend. Het type bridge is het standaard netwerk voor lokale communicatie tussen containers. Beide containers zitten op dit netwerk en kunnen elkaar bereiken via hun servicenaam
+    `driver: bridge` - Maakt een **netwerk aan met de naam frontend**. Het type **bridge** is het **standaard netwerk** voor **lokale communicatie tussen containers.** Beide containers zitten op dit netwerk en kunnen elkaar bereiken via hun servicenaam
 * `volumes:`
-  `shared-volume:` - Maakt een gedeeld volume aan dat door beide containers gebruikt wordt. Bestanden die app wegschrijft naar /app/data zijn beschikbaar voor web via /usr/share/nginx/html en omgekeerd.
+  `shared-volume:` - Maakt een **gedeeld volume** aan dat door beide containers gebruikt wordt. Bestanden die app **wegschrijft** naar **/app/data** zijn beschikbaar voor **web via /usr/share/nginx/html** en omgekeerd.
 
