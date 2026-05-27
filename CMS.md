@@ -94,13 +94,13 @@ Zet de nodige informatie op in je pagina.
 
 <img width="1158" height="650" alt="image" src="https://github.com/user-attachments/assets/422cbf09-d7f5-4c81-941e-1941e8ba0a07" />
 
-5 - Opslaan en pagina publiceren
+5 - **Opslaan en pagina publiceren**
 
 Klik onderaan op "Save" om de pagina op te slaan en vinkje op publiceren.
 
 <img width="399" height="139" alt="image" src="https://github.com/user-attachments/assets/58899767-7eff-4505-befe-5810dc835bea" />
 
-6 - Eindresultaat
+6 - **Eindresultaat**
 
 Je CV pagina is nu zichtbaar op je Drupal website.
 
