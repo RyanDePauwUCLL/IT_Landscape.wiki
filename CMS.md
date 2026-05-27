@@ -10,47 +10,47 @@ Ik heb gekozen voor **Drupal** omdat het is een **veilig en betrouwbaar** **CMS*
 
 ## Belangrijkste concepten van Drupal:
 
-### Editors
+## Editors
 
 De **Drupal-editor** is typisch een WYSIWYG-interface ("what you see is what you get"), waarmee contentmakers tekst kunnen opmaken, media kunnen invoegen en links kunnen aanmaken zonder HTML te hoeven schrijven.
 
-**Inhoudstypen**
+### **Inhoudstypen**
 
 Inhoudstypen zijn sjablonen voor verschillende soorten inhoud op een Drupal-site, zoals artikelen, blogposts, producten of evenementen. Elk inhoudstype definieert een reeks velden die de structuur en elementen van die inhoud vertegenwoordigen, zoals titels, hoofdtekst, afbeeldingen en datums.
 
-**Velden**
+### **Velden**
 
 Velden zijn de bouwstenen van inhoudstypen en maken het mogelijk specifieke stukken informatie op te slaan binnen een inhoudsitem. Drupal biedt een breed scala aan veldtypen, waaronder tekst (zowel plain als opgemaakt), cijfers, datums, afbeeldingen, bestanden en verwijzingen naar andere inhoud of bestanden. Velden kunnen worden aangepast en hergebruikt voor verschillende inhoudstypen.
 
-**Taxonomie**
+### **Taxonomie**
 
 Het taxonomiesysteem maakt de categorisering en organisatie van inhoud mogelijk door middel van vocabulaires en termen. Vocabulaires zijn sets gerelateerde termen (zoals categorieën of tags) die kunnen worden toegepast op inhoudsitems, waardoor de organisatie, filtering en zoekfunctie ervan wordt vergemakkelijkt.
 
-**Views**
+### **Views**
 
 Views is een krachtige querybouwer en displaymanager in Drupal waarmee gebruikers aangepaste lijsten en weergaven van inhoud kunnen maken op basis van verschillende criteria. Het maakt het mogelijk dynamische pagina's, blokken en feeds te maken die inhoud weergeven volgens specifieke filters, zoals recente berichten, inhoud per auteur of items getagd met een bepaalde term.
 
-**Blokken**
+### **Blokken**
 
 Blokken zijn afzonderlijke stukjes inhoud of functionaliteit die in verschillende regio's (zoals headers, voetteksten en zijbalken) op een Drupal-site kunnen worden geplaatst. Dit systeem zorgt voor een hoge mate van flexibiliteit bij het indelen van inhoud en functies op een site.
 
-**Menu's**
+### **Menu's**
 
 Het menusysteem van Drupal helpt bij het creëren van navigatiestructuren waarmee gebruikers informatie op een site kunnen vinden. Menu's kunnen dynamisch worden gegenereerd op basis van de inhoudsstructuur of handmatig worden samengesteld, waardoor een veelzijdige manier wordt geboden om bezoekers te begeleiden.
 
-**Modules en thema's**
+### **Modules en thema's**
 
 Modules en thema's beïnvloeden de inhoudsarchitectuur van Drupal aanzienlijk: modules breiden de functionaliteit uit en kunnen nieuwe inhoudstypen, velden of taxonomiesystemen toevoegen, terwijl thema's het uiterlijk en de lay-out van de site bepalen en van invloed zijn op de manier waarop inhoud wordt gepresenteerd.
 
 ***
 
-### Achterliggende programmeertaal
+## Achterliggende programmeertaal
 
 **Drupal** is gebaseerd op de **LAMP-stack: Linux (besturingssysteem), Apache (webserver), MySQL (database) en PHP (programmeertaal).** Het heeft een **modulaire opbouw**: functies toevoegen of verwijderen kan door modules te installeren of te deïnstalleren, en het uiterlijk aanpassen doe je via thema's.
 
 ***
 
-### Populairste websites die Drupal gebruiken
+## Populairste websites die Drupal gebruiken
 
 **Tesla**
 
