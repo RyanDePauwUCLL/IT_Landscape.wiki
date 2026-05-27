@@ -12,6 +12,8 @@ Ik heb gekozen voor **Drupal** omdat het is een **veilig en betrouwbaar** **CMS*
 
 ### Editors
 
+De **Drupal-editor** is typisch een WYSIWYG-interface ("what you see is what you get"), waarmee contentmakers tekst kunnen opmaken, media kunnen invoegen en links kunnen aanmaken zonder HTML te hoeven schrijven.
+
 **Inhoudstypen**
 
 Inhoudstypen zijn sjablonen voor verschillende soorten inhoud op een Drupal-site, zoals artikelen, blogposts, producten of evenementen. Elk inhoudstype definieert een reeks velden die de structuur en elementen van die inhoud vertegenwoordigen, zoals titels, hoofdtekst, afbeeldingen en datums.
@@ -70,6 +72,7 @@ Modules en thema's beïnvloeden de inhoudsarchitectuur van Drupal aanzienlijk: m
 
 - **VentureFund** – herbouwd op Drupal 9 als portaal voor beleggingsprofielen en casestudies, met eenvoudig contentbeheer en een schaalbaar platform voor innovatieve startups.
 
+***
 
 # Opstart-instructies
 
