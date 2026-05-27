@@ -65,3 +65,39 @@ Drupal installeert zich automatisch. Daarna vul je in:
 * Wachtwoord - kies een wachtwoord
 
 Klik op **"Save and continue"** en je Drupal website is klaar!
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/ba10981d-8b1e-4db7-9df3-471c8410cfa5" />
+
+# Mijn CV-pagina
+
+## Stappenplan
+
+1 - **Log in op Drupal**
+
+Ga naar http://localhost:8080/user/login en log in met je beheerdersaccount.
+
+2 - **Ga naar Content**
+
+Klik in het bovenste menu op **"Snelkoppeling" **en dan op **"Add content"**.
+
+<img width="461" height="80" alt="image" src="https://github.com/user-attachments/assets/2b4cfd15-04de-4a9f-a351-cbf14fd8fcc5" />
+
+3 - **Kies een content type**
+
+Kies **"Eenvoudige pagina"** als **content type** voor je CV pagina.
+
+<img width="858" height="410" alt="image" src="https://github.com/user-attachments/assets/280819a2-fac8-457a-9f82-2664268e4fa5" />
+
+4 - **Vul je CV in**
+
+Zet de nodige informatie op in je pagina.
+
+<img width="1158" height="650" alt="image" src="https://github.com/user-attachments/assets/422cbf09-d7f5-4c81-941e-1941e8ba0a07" />
+
+5 - Opslaan en pagina publiceren
+
+Klik onderaan op "Save" om de pagina op te slaan en vinkje op publiceren.
+
+<img width="399" height="139" alt="image" src="https://github.com/user-attachments/assets/58899767-7eff-4505-befe-5810dc835bea" />
+
+
