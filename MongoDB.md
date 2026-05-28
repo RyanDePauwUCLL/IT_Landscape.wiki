@@ -40,9 +40,45 @@ Met zijn flexibele schema en de mogelijkheid om data uit meerdere bronnen samen 
 
 # Installatie
 
-1 - Je installeert eerst Docker Desktop via deze link:
+**1 - Je installeert eerst Docker Desktop via deze link:**
 
 https://www.docker.com/products/docker-desktop/
+
+**2 - Je checkt als Docker geïnstalleerd is:**
+
+`docker --version`
+
+<img width="306" height="44" alt="image" src="https://github.com/user-attachments/assets/0e6891ed-0e51-43c5-94b1-b9b846e2758d" />
+
+**3 - Pull de MongoDB image**
+
+`docker pull mongodb/mongodb-community-server`
+
+Hiermee downloadt je de officiële MongoDB Communit Server-afbeelding (image)
+
+**4 - Maak een Docker Volume (optioneel)**
+
+Om uw MongoDB-gegevens na de levenscyclus van de container te laten voortbestaan
+
+`docker volume create mongodb_data`
+
+**5 - Uitvoeren MongoDB container**
+
+**Basis run commando:**
+
+`docker run --name mongodb -d -p 27017:27017 mongodb/mongodb-community-server`
+
+**Met datapersistentie met behulp van het volume**
+
+`docker run --name mongodb -d -p 27017:27017 -v mongodb_data:/data/db mongodb/mongodb-community-server`
+
+**Met authenticatie ingeschakeld:**
+
+`docker run --name mongodb -d -p 27017:27017 -v mongodb_data:/data/db -e MONGO_INITDB_ROOT_USERNAME=admin -e MONGO_INITDB_ROOT_PASSWORD=password mongodb/mongodb-community-server`
+
+**6 - Controleer of MongoDB actief is**
+
+`docker ps`
 
 Bronnen:
 
