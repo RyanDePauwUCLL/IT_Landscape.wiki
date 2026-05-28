@@ -37,3 +37,9 @@ Voor big data-toepassingen biedt MongoDB snelle data-ingestie, lage latentie, re
 **Single view-applicaties**
 
 Met zijn flexibele schema en de mogelijkheid om data uit meerdere bronnen samen te voegen, maakt MongoDB het eenvoudig om één gecombineerd overzicht van je data te creëren.
+
+Bronnen:
+
+https://www.ovhcloud.com/nl/learn/what-is-mongodb/
+
+https://www.oracle.com/nl/database/nosql/what-is-nosql/#types-of-nosql-databases
