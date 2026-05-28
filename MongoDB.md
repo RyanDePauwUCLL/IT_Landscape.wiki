@@ -32,7 +32,7 @@ Het flexibele datamodel maakt MongoDB geschikt voor AI-, edge- en IoT-toepassing
 
 **Big data**
 
-Voor big data-toepassingen biedt MongoDB snelle data-ingestie, lage latentie, realtime analyse en eenvoudige horizontale schaalbaarheid — allemaal binnen één platform.
+Voor big data-toepassingen biedt MongoDB snelle data-ingestie, lage latentie, realtime analyse en eenvoudige horizontale schaalbaarheid, allemaal binnen één platform.
 
 **Single view-applicaties**
 
