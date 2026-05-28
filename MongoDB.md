@@ -54,6 +54,8 @@ https://www.docker.com/products/docker-desktop/
 
 `docker pull mongodb/mongodb-community-server`
 
+<img width="841" height="234" alt="image" src="https://github.com/user-attachments/assets/122e5c0a-6aed-4a82-944b-60503784e296" />
+
 Hiermee downloadt je de officiële MongoDB Communit Server-afbeelding (image)
 
 **4 - Maak een Docker Volume (optioneel)**
@@ -61,6 +63,8 @@ Hiermee downloadt je de officiële MongoDB Communit Server-afbeelding (image)
 Om uw MongoDB-gegevens na de levenscyclus van de container te laten voortbestaan
 
 `docker volume create mongodb_data`
+
+<img width="453" height="43" alt="image" src="https://github.com/user-attachments/assets/fc89df4a-98a9-4022-b656-e3ab2524b99a" />
 
 **5 - Uitvoeren MongoDB container**
 
@@ -76,9 +80,15 @@ Om uw MongoDB-gegevens na de levenscyclus van de container te laten voortbestaan
 
 `docker run --name mongodb -d -p 27017:27017 -v mongodb_data:/data/db -e MONGO_INITDB_ROOT_USERNAME=admin -e MONGO_INITDB_ROOT_PASSWORD=password mongodb/mongodb-community-server`
 
+<img width="975" height="52" alt="image" src="https://github.com/user-attachments/assets/c78e8350-f516-43ca-ad23-a26e612aa663" />
+
 **6 - Controleer of MongoDB actief is**
 
 `docker ps`
+
+<img width="1097" height="46" alt="image" src="https://github.com/user-attachments/assets/7da5298a-5e88-4166-872f-1eba9a0994ec" />
+
+<img width="975" height="90" alt="image" src="https://github.com/user-attachments/assets/8ec17e26-3cad-467d-b61f-7059b39df2c9" />
 
 Bronnen:
 
