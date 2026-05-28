@@ -17,3 +17,23 @@ In plaats van extra servers toe te voegen, schalen **NoSQL-databases** horizonta
 **Hoge prestaties**
 
 De **schaalbare** architectuur zorgt voor snelle en voorspelbare responstijden, zelfs wanneer het gegevensvolume toeneemt. Daarom worden NoSQL-databases veel gebruikt in applicaties die dagelijks grote hoeveelheden gegevens verwerken en tegelijk een vlotte gebruikerservaring vereisen.
+
+# Waarom MongoDB? & Praktische toepassingen
+
+**MongoDB** is een flexibele **NoSQL-database** die goed past bij moderne toepassingen waar snelheid, schaalbaarheid en variabele datastructuren een rol spelen. Dankzij het documentgeoriënteerde model, automatische failover en ondersteuning voor complexe queries is het inzetbaar in veel verschillende contexten.
+
+**Moderne webapplicaties**
+
+MongoDB is gebouwd voor hoge lees- en schrijfsnelheden, waardoor het ideaal is voor schaalbare webapplicaties die veel data verwerken en goede prestaties vereisen.
+
+**AI, edge en IoT**
+
+Het flexibele datamodel maakt MongoDB geschikt voor AI-, edge- en IoT-toepassingen, waarbij vaak grote hoeveelheden uiteenlopende data in realtime worden verwerkt.
+
+**Big data**
+
+Voor big data-toepassingen biedt MongoDB snelle data-ingestie, lage latentie, realtime analyse en eenvoudige horizontale schaalbaarheid — allemaal binnen één platform.
+
+**Single view-applicaties**
+
+Met zijn flexibele schema en de mogelijkheid om data uit meerdere bronnen samen te voegen, maakt MongoDB het eenvoudig om één gecombineerd overzicht van je data te creëren.
