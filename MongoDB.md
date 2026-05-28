@@ -38,6 +38,12 @@ Voor big data-toepassingen biedt MongoDB snelle data-ingestie, lage latentie, re
 
 Met zijn flexibele schema en de mogelijkheid om data uit meerdere bronnen samen te voegen, maakt MongoDB het eenvoudig om één gecombineerd overzicht van je data te creëren.
 
+# Installatie
+
+1 - Je installeert eerst Docker Desktop via deze link:
+
+https://www.docker.com/products/docker-desktop/
+
 Bronnen:
 
 https://www.ovhcloud.com/nl/learn/what-is-mongodb/
