@@ -154,6 +154,6 @@ Daarna pusht je:
 
 **8 - Je checkt als je Github Action Workflow werkt**
 
-<img width="1840" height="576" alt="image" src="https://github.com/user-attachments/assets/6ee36548-9f8c-4a47-b030-6c423b6eb7f2" />
+<img width="1000" height="375" alt="image" src="https://github.com/user-attachments/assets/6ee36548-9f8c-4a47-b030-6c423b6eb7f2" />
 
-En als het werkt is het klaar!
+En als het werkt, is het klaar!
