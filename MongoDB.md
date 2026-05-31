@@ -44,11 +44,15 @@ Met zijn flexibele schema en de mogelijkheid om data uit meerdere bronnen samen 
 
 https://www.docker.com/products/docker-desktop/
 
+***
+
 **2 - Je checkt als Docker geïnstalleerd is:**
 
 `docker --version`
 
 <img width="306" height="44" alt="image" src="https://github.com/user-attachments/assets/0e6891ed-0e51-43c5-94b1-b9b846e2758d" />
+
+***
 
 **3 - Pull de MongoDB image**
 
@@ -58,6 +62,8 @@ https://www.docker.com/products/docker-desktop/
 
 Hiermee downloadt je de officiële MongoDB Community Server-afbeelding (image)
 
+***
+
 **4 - Maak een Docker Volume (optioneel)**
 
 Om uw MongoDB-gegevens na de levenscyclus van de container te laten voortbestaan
@@ -65,6 +71,8 @@ Om uw MongoDB-gegevens na de levenscyclus van de container te laten voortbestaan
 `docker volume create mongodb_data`
 
 <img width="453" height="43" alt="image" src="https://github.com/user-attachments/assets/fc89df4a-98a9-4022-b656-e3ab2524b99a" />
+
+***
 
 **5 - Uitvoeren MongoDB container**
 
@@ -82,6 +90,8 @@ Om uw MongoDB-gegevens na de levenscyclus van de container te laten voortbestaan
 
 <img width="975" height="52" alt="image" src="https://github.com/user-attachments/assets/c78e8350-f516-43ca-ad23-a26e612aa663" />
 
+***
+
 **6 - Controleer of MongoDB actief is**
 
 `docker ps`
@@ -90,7 +100,61 @@ Om uw MongoDB-gegevens na de levenscyclus van de container te laten voortbestaan
 
 <img width="975" height="90" alt="image" src="https://github.com/user-attachments/assets/8ec17e26-3cad-467d-b61f-7059b39df2c9" />
 
+***
 
+**7 - Installatie MongoDB Express**
+
+Eerst maak je een network aan met de juiste naam via dit commando:
+
+`docker network create some-network`
+
+<img width="602" height="41" alt="image" src="https://github.com/user-attachments/assets/16bb7f8a-deb9-4f06-bc67-38aff7cb6bfa" />
+
+***
+
+Dit commando start een MongoDB container op de achtergrond, verbindt die met het aangemaakte network, koppelt een volume voor persistente opslag en stelt authenticatie in met een gebruikersnaam en wachtwoord.
+
+```
+docker run --name mongodb -d --network some-network -p 27017:27017 -v mongodb_data:/data/db -e MONGO_INITDB_ROOT_USERNAME=admin -e MONGO_INITDB_ROOT_PASSWORD=password mongodb/mongodb-community-server
+```
+
+***
+
+Dit commando start een Mongo Express container op de achtergrond, verbindt die met hetzelfde network als MongoDB en maakt de webinterface toegankelijk op poort 8081.
+
+```
+docker run --name mongo-express -d --network some-network -p 8081:8081 -e ME_CONFIG_MONGODB_ADMINUSERNAME=admin -e ME_CONFIG_MONGODB_ADMINPASSWORD=password -e ME_CONFIG_MONGODB_SERVER=mongodb mongo-express
+```
+
+<img width="1027" height="98" alt="image" src="https://github.com/user-attachments/assets/9c3954e2-d12f-4772-b654-79cf5265b2da" />
+
+***
+
+of in een `compose.yaml` file
+
+```
+services:
+  mongo:
+    image: mongo
+    restart: always
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: password
+
+  mongo-express:
+    image: mongo-express
+    restart: always
+    ports:
+      - 8081:8081
+    environment:
+      ME_CONFIG_MONGODB_URL: mongodb://root:example@mongo:27017/
+      ME_CONFIG_BASICAUTH_ENABLED: true
+      ME_CONFIG_BASICAUTH_USERNAME: mongoexpressuser
+      ME_CONFIG_BASICAUTH_PASSWORD: mongoexpresspass
+```
+
+
+# Beheer
 
 Bronnen:
 
