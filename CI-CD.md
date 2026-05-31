@@ -9,3 +9,21 @@ Het doel van CI is om een duidelijke en geautomatiseerde manier te creëren voor
 **Continuous delivery**
 
 **Continuous delivery** begint waar Continuous Integration stopt. CD vereenvoudigt het proces om de nieuwe codewijzigingen op verschillende omgevingen te krijgen. Dit kan bijvoorbeeld een productieserver zijn. De meeste teams hebben te maken met veel andere omgevingen dan productie, zoals acceptatie- en testomgevingen die elk weer een eigen configuratie hebben. CD zorgt ervoor dat er een geautomatiseerde manier is om codewijzigingen door te voeren naar deze verschillende omgevingen.
+
+# Wat zijn voordelen CI/CD ?
+
+* Snellere time-to-market: 
+
+CI/CD automatiseert het testen en implementeren, waardoor je sneller nieuwe functies en updates kan uitbrengen.
+
+* Betrouwbare software: 
+
+Door geautomatiseerd testen wordt alleen gevalideerde code geïmplementeerd, wat de kans op storingen na release minimaliseert.
+
+* Kostenbesparingen: 
+
+Bugs worden vroeg opgespoord, waardoor dure fixes na release vermeden worden. Automatisering van repetitieve taken vermindert ook de werklast van development teams.
+
+* Snel aanpassingsvermogen: 
+
+CI/CD maakt frequente kleine releases mogelijk, waardoor feedbackloops kort blijven en je snel kan reageren op veranderende marktomstandigheden.
