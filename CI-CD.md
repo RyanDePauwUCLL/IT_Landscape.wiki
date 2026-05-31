@@ -162,7 +162,7 @@ Daarna pusht je:
 
 En als het werkt, is het klaar!
 
-Bronnen:
+# Bronnen:
 
 https://www.elasticweb.nl/kennisbank/continuous-integration-en-continuous-delivery-verder-uitgelegd
 
