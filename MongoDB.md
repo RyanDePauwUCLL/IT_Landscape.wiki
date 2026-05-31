@@ -196,6 +196,8 @@ Back-up kopiëren naar je lokale machine:
 
 ### Herstellen
 
+Je kan de backup herstellen door deze commando uit te voeren:
+
 `docker exec mongodb mongorestore /data/db/backup`
 
 ### Docker volumes voor persistente opslag
