@@ -65,7 +65,7 @@ CI/CD maakt frequente kleine releases mogelijk, waardoor feedbackloops kort blij
 
 <img width="707" height="298" alt="image" src="https://github.com/user-attachments/assets/1cced58a-0fda-4495-99c1-bdf315bdab02" />
 
-**4 - Run je container door deze commando te gebruiken:
+**4 - Run je container door deze commando te gebruiken:**
 
 `docker run -d -p 127.0.0.1:3000:3000 getting-started`
 
