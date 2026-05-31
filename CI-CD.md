@@ -157,4 +157,7 @@ Daarna pusht je:
 
 <img width="1000" height="375" alt="image" src="https://github.com/user-attachments/assets/6ee36548-9f8c-4a47-b030-6c423b6eb7f2" />
 
+<img width="1000" height="375" alt="image" src="https://github.com/user-attachments/assets/ac784066-989c-402b-b1f0-0d30b2b68eb5" />
+
+
 En als het werkt, is het klaar!
