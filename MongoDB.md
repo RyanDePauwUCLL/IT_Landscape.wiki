@@ -184,6 +184,29 @@ En nog enkele andere beheersacties!
 
 # Beheer
 
+### Back-ups maken
+
+`docker exec mongodb mongodump --out /data/db/backup`
+
+Back-up kopiëren naar je lokale machine:
+
+`docker cp mongodb:/data/db/backup ./backup`
+
+### Herstellen
+
+`docker exec mongodb mongorestore /data/db/backup`
+
+### Docker volumes voor persistente opslag
+
+Docker volumes zorgen ervoor dat je data bewaard blijft als de container gestopt of verwijderd wordt.
+
+`docker volume create mongodb_data`
+
+`docker volume inspect mongodb_data`
+
+### Schaalbaarheid
+
+MongoDB schaalt horizontaal via sharding, waarbij data verdeeld wordt over meerdere servers. Voor kleine projecten volstaat één container, maar voor grotere applicaties kan je meerdere MongoDB containers opstarten via een replica set.
 
 ***
 
