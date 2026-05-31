@@ -115,18 +115,31 @@ Eerst maak je een network aan met de juiste naam via dit commando:
 Dit commando start een MongoDB container op de achtergrond, verbindt die met het aangemaakte network, koppelt een volume voor persistente opslag en stelt authenticatie in met een gebruikersnaam en wachtwoord.
 
 ```
-docker run --name mongodb -d --network some-network -p 27017:27017 -v mongodb_data:/data/db -e MONGO_INITDB_ROOT_USERNAME=admin -e MONGO_INITDB_ROOT_PASSWORD=password mongodb/mongodb-community-server
+docker run --name mongo -d --network some-network -p 27017:27017 -v mongodb_data:/data/db mongodb/mongodb-community-server
 ```
+
+<img width="1477" height="175" alt="image" src="https://github.com/user-attachments/assets/391f48a2-a272-49db-baf7-f33363baf65b" />
 
 ***
 
 Dit commando start een Mongo Express container op de achtergrond, verbindt die met hetzelfde network als MongoDB en maakt de webinterface toegankelijk op poort 8081.
 
 ```
-docker run --name mongo-express -d --network some-network -p 8081:8081 -e ME_CONFIG_MONGODB_ADMINUSERNAME=admin -e ME_CONFIG_MONGODB_ADMINPASSWORD=password -e ME_CONFIG_MONGODB_SERVER=mongodb mongo-express
+docker run --name mongo-express -d --network some-network -p 8081:8081 -e ME_CONFIG_MONGODB_SERVER=mongo -e ME_CONFIG_BASICAUTH_ENABLED=false mongo-express
 ```
 
-<img width="1027" height="98" alt="image" src="https://github.com/user-attachments/assets/9c3954e2-d12f-4772-b654-79cf5265b2da" />
+<img width="1477" height="175" alt="image" src="https://github.com/user-attachments/assets/79d726e1-1bd9-49e1-85a0-2ce633121c5d" />
+
+Daarna krijg je dit open:
+
+<img width="342" height="247" alt="image" src="https://github.com/user-attachments/assets/1b645a24-fe02-4bdc-bd1d-f3bab25fe9f2" />
+
+Je vult de velden in met deze gegevens:
+
+* Gebruikersnaam: **admin**
+* Wachtwoord: **pass**
+
+Want het zijn de basis credentials.
 
 ***
 
@@ -153,11 +166,31 @@ services:
       ME_CONFIG_BASICAUTH_PASSWORD: mongoexpresspass
 ```
 
+**De Mongo Express homepage ziet er als volgt uit:**
+
+<img width="1468" height="432" alt="image" src="https://github.com/user-attachments/assets/e53c547f-351f-490a-ab95-8494a2d2f471" />
+
+**Je maakt een database door op deze knop te klikken:**
+
+<img width="1487" height="243" alt="image" src="https://github.com/user-attachments/assets/81642f07-350e-494f-8aa8-4cb70968c4a9" />
+
+**Je kan een collection aanmaken door deze knop te drukken:**
+
+<img width="481" height="73" alt="image" src="https://github.com/user-attachments/assets/c62227e3-f345-4e50-b152-96e6aa948987" />
+
+...
+
+En nog enkele andere beheersacties!
 
 # Beheer
+
+
+***
 
 Bronnen:
 
 https://www.ovhcloud.com/nl/learn/what-is-mongodb/
 
 https://www.oracle.com/nl/database/nosql/what-is-nosql/#types-of-nosql-databases
+
+https://hub.docker.com/_/mongo-express
