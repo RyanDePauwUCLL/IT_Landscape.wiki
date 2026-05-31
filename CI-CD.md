@@ -80,6 +80,7 @@ CI/CD maakt frequente kleine releases mogelijk, waardoor feedbackloops kort blij
 `git push`
 
 **6 - Maak een .yml file**
+
 Je moet meerdere bestand maken met **'.yml'** file daarin.
 
 zoals dit:
