@@ -12,18 +12,18 @@ Het doel van CI is om een duidelijke en geautomatiseerde manier te creëren voor
 
 # Wat zijn voordelen CI/CD ?
 
-* Snellere time-to-market: 
+1 - Snellere time-to-market: 
 
 CI/CD automatiseert het testen en implementeren, waardoor je sneller nieuwe functies en updates kan uitbrengen.
 
-* Betrouwbare software: 
+2 - Betrouwbare software: 
 
 Door geautomatiseerd testen wordt alleen gevalideerde code geïmplementeerd, wat de kans op storingen na release minimaliseert.
 
-* Kostenbesparingen: 
+3 - Kostenbesparingen: 
 
 Bugs worden vroeg opgespoord, waardoor dure fixes na release vermeden worden. Automatisering van repetitieve taken vermindert ook de werklast van development teams.
 
-* Snel aanpassingsvermogen: 
+4 - Snel aanpassingsvermogen: 
 
 CI/CD maakt frequente kleine releases mogelijk, waardoor feedbackloops kort blijven en je snel kan reageren op veranderende marktomstandigheden.
