@@ -161,3 +161,14 @@ Daarna pusht je:
 
 
 En als het werkt, is het klaar!
+
+Bronnen:
+
+https://www.elasticweb.nl/kennisbank/continuous-integration-en-continuous-delivery-verder-uitgelegd
+
+https://refleqt.be/nl/inzichten/de-voordelen-van-ci/cd-voor-jouw-software-development
+
+https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-images#publishing-images-to-github-packages
+
+https://docs.docker.com/get-started/workshop/02_our_app/
+
