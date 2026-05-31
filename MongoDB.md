@@ -186,6 +186,8 @@ En nog enkele andere beheersacties!
 
 ### Back-ups maken
 
+Een backup maken door deze commando uit te voeren:
+
 `docker exec mongodb mongodump --out /data/db/backup`
 
 Back-up kopiëren naar je lokale machine:
@@ -210,10 +212,12 @@ MongoDB schaalt horizontaal via sharding, waarbij data verdeeld wordt over meerd
 
 ***
 
-Bronnen:
+# Bronnen:
 
 https://www.ovhcloud.com/nl/learn/what-is-mongodb/
 
 https://www.oracle.com/nl/database/nosql/what-is-nosql/#types-of-nosql-databases
 
 https://hub.docker.com/_/mongo-express
+
+https://www.mongodb.com/docs/manual/core/backups/
